@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="compatBtn">Compatible Click</button>
+
+<script>
+
+let btn = document.getElementById("compatBtn");
+
+function clickMe() {
+ alert("Compatible!");
+}
+
+if (window.addEventListener) {
+ btn.addEventListener("click", clickMe);
+}
+else if (window.attachEvent) {
+ btn.attachEvent("onclick", clickMe);
+}
+
+</script>
+
+</body>
+</html>

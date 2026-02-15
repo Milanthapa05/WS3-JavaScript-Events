@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 id="title">Click Me</h1>
+
+<button onclick="removeListener()">Remove Listener</button>
+
+<script>
+
+let element = document.getElementById("title");
+
+function sayHello() {
+ alert("Hello!");
+}
+
+element.addEventListener("click", sayHello);
+
+function removeListener() {
+ element.removeEventListener("click", sayHello);
+}
+
+</script>
+
+</body>
+</html>

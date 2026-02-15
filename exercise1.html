@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Basic HTML Events</title>
+</head>
+
+<body>
+
+<h1>Common Events Demo</h1>
+
+<input type="text" onchange="alert('Input changed!')">
+
+<button onclick="alert('Button clicked!')">
+Click here
+</button>
+
+<p onmouseover="this.style.color='red'"
+   onmouseout="this.style.color='black'">
+Hover over me
+</p>
+
+<script>
+window.onload = function() {
+  document.body.innerHTML += "<p>Page loaded!</p>";
+};
+</script>
+
+</body>
+</html>
